@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "791263295676",
+    "project_id": "smartlibrary-2e518",
+    "storage_bucket": "smartlibrary-2e518.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:791263295676:android:0dcfdfd41f34d7bc5678b9",
+        "android_client_info": {
+          "package_name": "com.example.smart_library_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAd0zA3BQjuka-e_DOxJ6cgtKb2gqoEB1Y"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
